@@ -1,1 +1,2 @@
-Node syntax checks and combined classic-script parse check. Live Android, service worker update and data migration not verified.
+# Validation
+Passed: combined JavaScript syntax check, service worker syntax check, Node VM tests for progress validation, best sets, achievement counts and populated render functions. Browser smoke test blocked by environment administrator policy; Android, persistence, upgrade, offline and camera tests remain pending. Before beta, test all five tabs, backup/restore, dated logs, unit changes, badge unlocking and rest timer across pages. Do not clear site data.

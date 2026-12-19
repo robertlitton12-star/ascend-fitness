@@ -1,2 +1,2 @@
-# v0.3.1 stability patch
-Fix duplicate global esc declaration, distinguish storage and interface errors, refresh app cache automatically. Existing IndexedDB identity unchanged.
+# 0.4.0 Progress & Achievements
+Adds dated weight entries, goal weight, measurement trends, strength bests and trends, running log, nine derived achievements with artwork-backed medals. Existing IndexedDB identity and backup format retained. Starting weight is earliest logged weight. Charts use entry order, not proportional time. Badges are recalculated from current records and goals. No automatic fitness-device sync.
