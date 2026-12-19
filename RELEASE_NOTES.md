@@ -1,7 +1,2 @@
-# v0.1.1 — Foundation
-Initial independent ASCEND release. Emerald jade metallic styling, geometric artwork, local settings, water and weight logging, backups and PWA infrastructure.
-
-Known limitations: no original exercise source supplied, no workout or nutrition engine, no achievement logic, no original user art. No Android device or GitHub Pages deployment validation. See TESTING.md for checks.
-
-
-v0.1.1: Original artwork 7 appears on Home; all eight original photos are available in Settings. Exercise catalog included as data only. Existing database and backup identity unchanged. JavaScript syntax and archive integrity checked; browser, Android and offline behavior not tested.
+# ASCEND 0.2.0 — Performance Edition
+Adds exercise search/filter, saved exercise-order routines, active strength sessions, set logging, pause/resume, history, heaviest logged weight records, and a persistent deadline-based global rest timer. Adds a jade ink mask derived from artwork 7 and stronger CSS depth. Existing database and backup format retained. Cardio, nutrition, achievements and advanced charts remain future work. Routine templates store exercise order, not target sets. No background alarm guarantee.
