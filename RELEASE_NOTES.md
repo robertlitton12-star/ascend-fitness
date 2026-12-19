@@ -1,2 +1,2 @@
-# ASCEND 0.2.0 — Performance Edition
-Adds exercise search/filter, saved exercise-order routines, active strength sessions, set logging, pause/resume, history, heaviest logged weight records, and a persistent deadline-based global rest timer. Adds a jade ink mask derived from artwork 7 and stronger CSS depth. Existing database and backup format retained. Cardio, nutrition, achievements and advanced charts remain future work. Routine templates store exercise order, not target sets. No background alarm guarantee.
+# 0.2.1
+Separate Routines, Exercises and History views. Global draggable glass-style rest orb with countdown, pause/resume, +15 seconds and reset. Completion pulse and optional vibration. Service worker update prompt for future versions. Existing database and artwork retained. Orb position is session-only. Background alarms are not guaranteed.

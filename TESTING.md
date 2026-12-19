@@ -1,2 +1,1 @@
-# Validation
-Node syntax checks on app.js, workout.js and sw.js; catalog count and unique IDs checked; archive CRC and cache asset paths checked. No live browser, Android, IndexedDB migration, timer interaction or offline testing performed. Development preview. Export backup before updating. Close other app windows. Service worker update may require closing all ASCEND tabs and reopening after deployment.
+JavaScript syntax checked with Node. ZIP integrity checked. Android, service worker migration, touch interactions and full browser workflows not verified. Export backup before update.
