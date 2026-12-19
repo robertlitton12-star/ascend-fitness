@@ -1,0 +1,1306 @@
+[
+  {
+    "id": "ascend-ex-d58824f03d51bb28",
+    "name": "Bench press",
+    "group": "Chest",
+    "equipment": "Barbell",
+    "pattern": "press",
+    "cue": "Plant feet, brace and lower under control."
+  },
+  {
+    "id": "ascend-ex-2c7628e8ef0162b4",
+    "name": "Incline barbell press",
+    "group": "Chest",
+    "equipment": "Barbell",
+    "pattern": "press",
+    "cue": "Plant feet, brace and lower under control."
+  },
+  {
+    "id": "ascend-ex-6a407789bc05c701",
+    "name": "Decline barbell press",
+    "group": "Chest",
+    "equipment": "Barbell",
+    "pattern": "press",
+    "cue": "Plant feet, brace and lower under control."
+  },
+  {
+    "id": "ascend-ex-2d6cd57b11eea5e9",
+    "name": "Close-grip bench press",
+    "group": "Chest",
+    "equipment": "Barbell",
+    "pattern": "press",
+    "cue": "Plant feet, brace and lower under control."
+  },
+  {
+    "id": "ascend-ex-9a416dd6e9239e65",
+    "name": "Flat dumbbell press",
+    "group": "Chest",
+    "equipment": "Dumbbell",
+    "pattern": "press",
+    "cue": "Keep wrists stacked and use a comfortable range."
+  },
+  {
+    "id": "ascend-ex-9e5bd4d3c52ec3e6",
+    "name": "Incline dumbbell press",
+    "group": "Chest",
+    "equipment": "Dumbbell",
+    "pattern": "press",
+    "cue": "Keep wrists stacked and use a comfortable range."
+  },
+  {
+    "id": "ascend-ex-9a43d7ca032ebe37",
+    "name": "Decline dumbbell press",
+    "group": "Chest",
+    "equipment": "Dumbbell",
+    "pattern": "press",
+    "cue": "Keep wrists stacked and use a comfortable range."
+  },
+  {
+    "id": "ascend-ex-cf655a212c3d7f0d",
+    "name": "Neutral-grip dumbbell press",
+    "group": "Chest",
+    "equipment": "Dumbbell",
+    "pattern": "press",
+    "cue": "Keep wrists stacked and use a comfortable range."
+  },
+  {
+    "id": "ascend-ex-a57f1d7ecdaa5a18",
+    "name": "Chest press machine",
+    "group": "Chest",
+    "equipment": "Machine",
+    "pattern": "press",
+    "cue": "Adjust seat and keep shoulders supported."
+  },
+  {
+    "id": "ascend-ex-2d014636de443fbc",
+    "name": "Incline chest press machine",
+    "group": "Chest",
+    "equipment": "Machine",
+    "pattern": "press",
+    "cue": "Adjust seat and keep shoulders supported."
+  },
+  {
+    "id": "ascend-ex-22014dc8025e8374",
+    "name": "Incline Smith press",
+    "group": "Chest",
+    "equipment": "Machine",
+    "pattern": "press",
+    "cue": "Adjust seat and keep shoulders supported."
+  },
+  {
+    "id": "ascend-ex-9157cc4bc2bfb1f0",
+    "name": "Smith bench press",
+    "group": "Chest",
+    "equipment": "Machine",
+    "pattern": "press",
+    "cue": "Adjust seat and keep shoulders supported."
+  },
+  {
+    "id": "ascend-ex-d7d6d765eac05262",
+    "name": "Low-to-high cable fly",
+    "group": "Chest",
+    "equipment": "Cable",
+    "pattern": "fly",
+    "cue": "Keep a soft elbow bend and avoid overstretching."
+  },
+  {
+    "id": "ascend-ex-66b45b37cc11b67b",
+    "name": "High-to-low cable fly",
+    "group": "Chest",
+    "equipment": "Cable",
+    "pattern": "fly",
+    "cue": "Keep a soft elbow bend and avoid overstretching."
+  },
+  {
+    "id": "ascend-ex-8bd07c17caed84f6",
+    "name": "Cable crossover",
+    "group": "Chest",
+    "equipment": "Cable",
+    "pattern": "fly",
+    "cue": "Keep a soft elbow bend and avoid overstretching."
+  },
+  {
+    "id": "ascend-ex-5f4ab3b7abca7b0f",
+    "name": "Single-arm cable fly",
+    "group": "Chest",
+    "equipment": "Cable",
+    "pattern": "fly",
+    "cue": "Keep a soft elbow bend and avoid overstretching."
+  },
+  {
+    "id": "ascend-ex-e0a78c5efc6ad0e4",
+    "name": "Push-up",
+    "group": "Chest",
+    "equipment": "Bodyweight",
+    "pattern": "press",
+    "cue": "Keep body aligned and lower with control."
+  },
+  {
+    "id": "ascend-ex-ccc9948b5a6f5a1b",
+    "name": "Incline push-up",
+    "group": "Chest",
+    "equipment": "Bodyweight",
+    "pattern": "press",
+    "cue": "Keep body aligned and lower with control."
+  },
+  {
+    "id": "ascend-ex-4aeb8698a1f084f4",
+    "name": "Decline push-up",
+    "group": "Chest",
+    "equipment": "Bodyweight",
+    "pattern": "press",
+    "cue": "Keep body aligned and lower with control."
+  },
+  {
+    "id": "ascend-ex-4e3acf5aa77a8856",
+    "name": "Knee push-up",
+    "group": "Chest",
+    "equipment": "Bodyweight",
+    "pattern": "press",
+    "cue": "Keep body aligned and lower with control."
+  },
+  {
+    "id": "ascend-ex-8a9f60a35c43552d",
+    "name": "Lat pulldown",
+    "group": "Back",
+    "equipment": "Cable",
+    "pattern": "vertical pull",
+    "cue": "Pull elbows down without swinging."
+  },
+  {
+    "id": "ascend-ex-927648ed038553b3",
+    "name": "Neutral-grip pulldown",
+    "group": "Back",
+    "equipment": "Cable",
+    "pattern": "vertical pull",
+    "cue": "Pull elbows down without swinging."
+  },
+  {
+    "id": "ascend-ex-96af1af7cd957e84",
+    "name": "Single-arm pulldown",
+    "group": "Back",
+    "equipment": "Cable",
+    "pattern": "vertical pull",
+    "cue": "Pull elbows down without swinging."
+  },
+  {
+    "id": "ascend-ex-ff77c3cd631813e1",
+    "name": "Close-grip pulldown",
+    "group": "Back",
+    "equipment": "Cable",
+    "pattern": "vertical pull",
+    "cue": "Pull elbows down without swinging."
+  },
+  {
+    "id": "ascend-ex-e2117131088cad19",
+    "name": "Seated cable row",
+    "group": "Back",
+    "equipment": "Cable",
+    "pattern": "row",
+    "cue": "Brace torso and draw elbows back."
+  },
+  {
+    "id": "ascend-ex-f7ff63889cb8aa71",
+    "name": "Single-arm cable row",
+    "group": "Back",
+    "equipment": "Cable",
+    "pattern": "row",
+    "cue": "Brace torso and draw elbows back."
+  },
+  {
+    "id": "ascend-ex-19a49d36cc788de1",
+    "name": "Wide-grip cable row",
+    "group": "Back",
+    "equipment": "Cable",
+    "pattern": "row",
+    "cue": "Brace torso and draw elbows back."
+  },
+  {
+    "id": "ascend-ex-6caf291aabb47b1b",
+    "name": "Close-grip cable row",
+    "group": "Back",
+    "equipment": "Cable",
+    "pattern": "row",
+    "cue": "Brace torso and draw elbows back."
+  },
+  {
+    "id": "ascend-ex-fec410d50e93325c",
+    "name": "One-arm dumbbell row",
+    "group": "Back",
+    "equipment": "Dumbbell",
+    "pattern": "row",
+    "cue": "Support torso and avoid twisting."
+  },
+  {
+    "id": "ascend-ex-4ec76e743b3dd862",
+    "name": "Chest-supported dumbbell row",
+    "group": "Back",
+    "equipment": "Dumbbell",
+    "pattern": "row",
+    "cue": "Support torso and avoid twisting."
+  },
+  {
+    "id": "ascend-ex-703ddb0058ea7037",
+    "name": "Incline dumbbell row",
+    "group": "Back",
+    "equipment": "Dumbbell",
+    "pattern": "row",
+    "cue": "Support torso and avoid twisting."
+  },
+  {
+    "id": "ascend-ex-b3336ff4a5404738",
+    "name": "Seated row machine",
+    "group": "Back",
+    "equipment": "Machine",
+    "pattern": "row",
+    "cue": "Adjust support and pull smoothly."
+  },
+  {
+    "id": "ascend-ex-682d575e89040ead",
+    "name": "Chest-supported row machine",
+    "group": "Back",
+    "equipment": "Machine",
+    "pattern": "row",
+    "cue": "Adjust support and pull smoothly."
+  },
+  {
+    "id": "ascend-ex-104afaf78bb12909",
+    "name": "High row machine",
+    "group": "Back",
+    "equipment": "Machine",
+    "pattern": "row",
+    "cue": "Adjust support and pull smoothly."
+  },
+  {
+    "id": "ascend-ex-41e34473ae147283",
+    "name": "Barbell row",
+    "group": "Back",
+    "equipment": "Barbell",
+    "pattern": "row",
+    "cue": "Brace spine and hinge at hips."
+  },
+  {
+    "id": "ascend-ex-60ae7fbca4dab50f",
+    "name": "Pendlay row",
+    "group": "Back",
+    "equipment": "Barbell",
+    "pattern": "row",
+    "cue": "Brace spine and hinge at hips."
+  },
+  {
+    "id": "ascend-ex-f538800d39fc83d4",
+    "name": "Landmine row",
+    "group": "Back",
+    "equipment": "Barbell",
+    "pattern": "row",
+    "cue": "Brace spine and hinge at hips."
+  },
+  {
+    "id": "ascend-ex-46c2adbf375dcfab",
+    "name": "Pull-up",
+    "group": "Back",
+    "equipment": "Bodyweight",
+    "pattern": "vertical pull",
+    "cue": "Use controlled motion; use assistance if needed."
+  },
+  {
+    "id": "ascend-ex-6eb2d1eacf908925",
+    "name": "Chin-up",
+    "group": "Back",
+    "equipment": "Bodyweight",
+    "pattern": "vertical pull",
+    "cue": "Use controlled motion; use assistance if needed."
+  },
+  {
+    "id": "ascend-ex-4ed1079a0cfdaaaf",
+    "name": "Neutral-grip pull-up",
+    "group": "Back",
+    "equipment": "Bodyweight",
+    "pattern": "vertical pull",
+    "cue": "Use controlled motion; use assistance if needed."
+  },
+  {
+    "id": "ascend-ex-2c449a9f424a6438",
+    "name": "Back squat",
+    "group": "Legs",
+    "equipment": "Barbell",
+    "pattern": "squat",
+    "cue": "Brace, track knees with toes and use comfortable depth."
+  },
+  {
+    "id": "ascend-ex-a27fb5bf85129737",
+    "name": "Front squat",
+    "group": "Legs",
+    "equipment": "Barbell",
+    "pattern": "squat",
+    "cue": "Brace, track knees with toes and use comfortable depth."
+  },
+  {
+    "id": "ascend-ex-3bbb3606a437749f",
+    "name": "Box squat",
+    "group": "Legs",
+    "equipment": "Barbell",
+    "pattern": "squat",
+    "cue": "Brace, track knees with toes and use comfortable depth."
+  },
+  {
+    "id": "ascend-ex-d081534b2f8d64a2",
+    "name": "Smith squat",
+    "group": "Legs",
+    "equipment": "Machine",
+    "pattern": "squat",
+    "cue": "Keep feet stable and control depth."
+  },
+  {
+    "id": "ascend-ex-b5565b07526ebb83",
+    "name": "Leg press",
+    "group": "Legs",
+    "equipment": "Machine",
+    "pattern": "squat",
+    "cue": "Keep feet stable and control depth."
+  },
+  {
+    "id": "ascend-ex-f46548782fb7207c",
+    "name": "Hack squat",
+    "group": "Legs",
+    "equipment": "Machine",
+    "pattern": "squat",
+    "cue": "Keep feet stable and control depth."
+  },
+  {
+    "id": "ascend-ex-c80f028df3876194",
+    "name": "Belt squat",
+    "group": "Legs",
+    "equipment": "Machine",
+    "pattern": "squat",
+    "cue": "Keep feet stable and control depth."
+  },
+  {
+    "id": "ascend-ex-3357cfd4d0b32fef",
+    "name": "Goblet squat",
+    "group": "Legs",
+    "equipment": "Dumbbell",
+    "pattern": "squat",
+    "cue": "Keep balance and control the descent."
+  },
+  {
+    "id": "ascend-ex-30b2667381bc5ded",
+    "name": "Dumbbell squat",
+    "group": "Legs",
+    "equipment": "Dumbbell",
+    "pattern": "squat",
+    "cue": "Keep balance and control the descent."
+  },
+  {
+    "id": "ascend-ex-1e5d4eec5d3a6ccf",
+    "name": "Bulgarian split squat",
+    "group": "Legs",
+    "equipment": "Dumbbell",
+    "pattern": "squat",
+    "cue": "Keep balance and control the descent."
+  },
+  {
+    "id": "ascend-ex-de66111ba7df6a96",
+    "name": "Dumbbell reverse lunge",
+    "group": "Legs",
+    "equipment": "Dumbbell",
+    "pattern": "squat",
+    "cue": "Keep balance and control the descent."
+  },
+  {
+    "id": "ascend-ex-ffe154b1697ce24a",
+    "name": "Dumbbell step-up",
+    "group": "Legs",
+    "equipment": "Dumbbell",
+    "pattern": "squat",
+    "cue": "Keep balance and control the descent."
+  },
+  {
+    "id": "ascend-ex-52021c0bc586b524",
+    "name": "Bodyweight squat",
+    "group": "Legs",
+    "equipment": "Bodyweight",
+    "pattern": "squat",
+    "cue": "Use support as needed and move smoothly."
+  },
+  {
+    "id": "ascend-ex-383fa7a6f0e5f3bc",
+    "name": "Reverse lunge",
+    "group": "Legs",
+    "equipment": "Bodyweight",
+    "pattern": "squat",
+    "cue": "Use support as needed and move smoothly."
+  },
+  {
+    "id": "ascend-ex-13d76c42a524bdc4",
+    "name": "Split squat",
+    "group": "Legs",
+    "equipment": "Bodyweight",
+    "pattern": "squat",
+    "cue": "Use support as needed and move smoothly."
+  },
+  {
+    "id": "ascend-ex-f82eba1e75b3dc4b",
+    "name": "Step-up",
+    "group": "Legs",
+    "equipment": "Bodyweight",
+    "pattern": "squat",
+    "cue": "Use support as needed and move smoothly."
+  },
+  {
+    "id": "ascend-ex-d874076526978aa6",
+    "name": "Wall sit",
+    "group": "Legs",
+    "equipment": "Bodyweight",
+    "pattern": "squat",
+    "cue": "Use support as needed and move smoothly."
+  },
+  {
+    "id": "ascend-ex-5eac1fabd4595805",
+    "name": "Romanian deadlift",
+    "group": "Legs",
+    "equipment": "Barbell",
+    "pattern": "hinge",
+    "cue": "Hinge at hips, brace and keep load close."
+  },
+  {
+    "id": "ascend-ex-2b397e052daaebfa",
+    "name": "Conventional deadlift",
+    "group": "Legs",
+    "equipment": "Barbell",
+    "pattern": "hinge",
+    "cue": "Hinge at hips, brace and keep load close."
+  },
+  {
+    "id": "ascend-ex-498b3752f361dc51",
+    "name": "Sumo deadlift",
+    "group": "Legs",
+    "equipment": "Barbell",
+    "pattern": "hinge",
+    "cue": "Hinge at hips, brace and keep load close."
+  },
+  {
+    "id": "ascend-ex-b5e4fa87520dc7ff",
+    "name": "Trap bar deadlift",
+    "group": "Legs",
+    "equipment": "Barbell",
+    "pattern": "hinge",
+    "cue": "Hinge at hips, brace and keep load close."
+  },
+  {
+    "id": "ascend-ex-2be52bed988a6257",
+    "name": "Dumbbell Romanian deadlift",
+    "group": "Legs",
+    "equipment": "Dumbbell",
+    "pattern": "hinge",
+    "cue": "Push hips back with a neutral spine."
+  },
+  {
+    "id": "ascend-ex-1e3fe051620f7b40",
+    "name": "Single-leg Romanian deadlift",
+    "group": "Legs",
+    "equipment": "Dumbbell",
+    "pattern": "hinge",
+    "cue": "Push hips back with a neutral spine."
+  },
+  {
+    "id": "ascend-ex-df028d5034f373fc",
+    "name": "Seated leg curl",
+    "group": "Legs",
+    "equipment": "Machine",
+    "pattern": "knee flexion",
+    "cue": "Align joint with pivot and control return."
+  },
+  {
+    "id": "ascend-ex-e4cf63f78613bfb3",
+    "name": "Lying leg curl",
+    "group": "Legs",
+    "equipment": "Machine",
+    "pattern": "knee flexion",
+    "cue": "Align joint with pivot and control return."
+  },
+  {
+    "id": "ascend-ex-d6ab21cf9afc638b",
+    "name": "Standing leg curl",
+    "group": "Legs",
+    "equipment": "Machine",
+    "pattern": "knee flexion",
+    "cue": "Align joint with pivot and control return."
+  },
+  {
+    "id": "ascend-ex-e5b5d0c32b1f8965",
+    "name": "Leg extension",
+    "group": "Legs",
+    "equipment": "Machine",
+    "pattern": "knee extension",
+    "cue": "Align knee with pivot and avoid jerking."
+  },
+  {
+    "id": "ascend-ex-40899454e55b1bb4",
+    "name": "Standing calf raise machine",
+    "group": "Legs",
+    "equipment": "Machine",
+    "pattern": "calf",
+    "cue": "Raise heels smoothly and lower under control."
+  },
+  {
+    "id": "ascend-ex-a83021ae16da07ed",
+    "name": "Seated calf raise",
+    "group": "Legs",
+    "equipment": "Machine",
+    "pattern": "calf",
+    "cue": "Raise heels smoothly and lower under control."
+  },
+  {
+    "id": "ascend-ex-b600e8a16ec3ffda",
+    "name": "Leg press calf raise",
+    "group": "Legs",
+    "equipment": "Machine",
+    "pattern": "calf",
+    "cue": "Raise heels smoothly and lower under control."
+  },
+  {
+    "id": "ascend-ex-1e0cc350949327a6",
+    "name": "Standing calf raise",
+    "group": "Legs",
+    "equipment": "Bodyweight",
+    "pattern": "calf",
+    "cue": "Use support and a comfortable range."
+  },
+  {
+    "id": "ascend-ex-e0034e1b488e1636",
+    "name": "Single-leg calf raise",
+    "group": "Legs",
+    "equipment": "Bodyweight",
+    "pattern": "calf",
+    "cue": "Use support and a comfortable range."
+  },
+  {
+    "id": "ascend-ex-08b83dab55fa8215",
+    "name": "Hip abductor machine",
+    "group": "Glutes",
+    "equipment": "Machine",
+    "pattern": "hip abduction",
+    "cue": "Keep pelvis steady and avoid bouncing."
+  },
+  {
+    "id": "ascend-ex-845095b98936b8e5",
+    "name": "Cable kickback",
+    "group": "Glutes",
+    "equipment": "Cable",
+    "pattern": "hip extension",
+    "cue": "Keep pelvis steady and avoid arching back."
+  },
+  {
+    "id": "ascend-ex-19646e035cf9b5dd",
+    "name": "Cable pull-through",
+    "group": "Glutes",
+    "equipment": "Cable",
+    "pattern": "hip extension",
+    "cue": "Keep pelvis steady and avoid arching back."
+  },
+  {
+    "id": "ascend-ex-366dcd030fa791f5",
+    "name": "Glute bridge",
+    "group": "Glutes",
+    "equipment": "Bodyweight",
+    "pattern": "hip extension",
+    "cue": "Brace and extend hips without arching."
+  },
+  {
+    "id": "ascend-ex-9196cfbb94adfc79",
+    "name": "Single-leg glute bridge",
+    "group": "Glutes",
+    "equipment": "Bodyweight",
+    "pattern": "hip extension",
+    "cue": "Brace and extend hips without arching."
+  },
+  {
+    "id": "ascend-ex-995540c561c7a470",
+    "name": "Barbell hip thrust",
+    "group": "Glutes",
+    "equipment": "Barbell",
+    "pattern": "hip extension",
+    "cue": "Keep ribs down and extend hips smoothly."
+  },
+  {
+    "id": "ascend-ex-a8c90e71a461e249",
+    "name": "Shoulder press",
+    "group": "Shoulders",
+    "equipment": "Dumbbell",
+    "pattern": "overhead press",
+    "cue": "Brace torso and press in a comfortable path."
+  },
+  {
+    "id": "ascend-ex-00c29cf885834904",
+    "name": "Seated dumbbell press",
+    "group": "Shoulders",
+    "equipment": "Dumbbell",
+    "pattern": "overhead press",
+    "cue": "Brace torso and press in a comfortable path."
+  },
+  {
+    "id": "ascend-ex-6e952765c12f5d7a",
+    "name": "Arnold press",
+    "group": "Shoulders",
+    "equipment": "Dumbbell",
+    "pattern": "overhead press",
+    "cue": "Brace torso and press in a comfortable path."
+  },
+  {
+    "id": "ascend-ex-1a0f571fcee168bf",
+    "name": "Standing dumbbell press",
+    "group": "Shoulders",
+    "equipment": "Dumbbell",
+    "pattern": "overhead press",
+    "cue": "Brace torso and press in a comfortable path."
+  },
+  {
+    "id": "ascend-ex-612284a1177e98d5",
+    "name": "Machine shoulder press",
+    "group": "Shoulders",
+    "equipment": "Machine",
+    "pattern": "overhead press",
+    "cue": "Adjust seat and avoid excessive back arch."
+  },
+  {
+    "id": "ascend-ex-a955cb7f6887a6f0",
+    "name": "Smith shoulder press",
+    "group": "Shoulders",
+    "equipment": "Machine",
+    "pattern": "overhead press",
+    "cue": "Adjust seat and avoid excessive back arch."
+  },
+  {
+    "id": "ascend-ex-887403ab08acb277",
+    "name": "Overhead press",
+    "group": "Shoulders",
+    "equipment": "Barbell",
+    "pattern": "overhead press",
+    "cue": "Brace and keep bar path controlled."
+  },
+  {
+    "id": "ascend-ex-395d0c999f862303",
+    "name": "Seated barbell press",
+    "group": "Shoulders",
+    "equipment": "Barbell",
+    "pattern": "overhead press",
+    "cue": "Brace and keep bar path controlled."
+  },
+  {
+    "id": "ascend-ex-2327341c5c3ad1aa",
+    "name": "Dumbbell lateral raise",
+    "group": "Shoulders",
+    "equipment": "Dumbbell",
+    "pattern": "lateral raise",
+    "cue": "Use light load and avoid swinging."
+  },
+  {
+    "id": "ascend-ex-b87914d7a891aebc",
+    "name": "Seated lateral raise",
+    "group": "Shoulders",
+    "equipment": "Dumbbell",
+    "pattern": "lateral raise",
+    "cue": "Use light load and avoid swinging."
+  },
+  {
+    "id": "ascend-ex-6080c69ed99edae0",
+    "name": "Lean-away lateral raise",
+    "group": "Shoulders",
+    "equipment": "Dumbbell",
+    "pattern": "lateral raise",
+    "cue": "Use light load and avoid swinging."
+  },
+  {
+    "id": "ascend-ex-fc6e3e253b06fa7a",
+    "name": "Cable lateral raise",
+    "group": "Shoulders",
+    "equipment": "Cable",
+    "pattern": "lateral raise",
+    "cue": "Raise smoothly with a soft elbow."
+  },
+  {
+    "id": "ascend-ex-764f384f00e0860a",
+    "name": "Behind-body cable lateral raise",
+    "group": "Shoulders",
+    "equipment": "Cable",
+    "pattern": "lateral raise",
+    "cue": "Raise smoothly with a soft elbow."
+  },
+  {
+    "id": "ascend-ex-1db96cebee932f46",
+    "name": "Rear delt fly",
+    "group": "Shoulders",
+    "equipment": "Dumbbell",
+    "pattern": "rear delt",
+    "cue": "Hinge or support chest and raise with control."
+  },
+  {
+    "id": "ascend-ex-103e6e0a73f59141",
+    "name": "Chest-supported rear delt fly",
+    "group": "Shoulders",
+    "equipment": "Dumbbell",
+    "pattern": "rear delt",
+    "cue": "Hinge or support chest and raise with control."
+  },
+  {
+    "id": "ascend-ex-107a8b11bd7c59c6",
+    "name": "Face pull",
+    "group": "Shoulders",
+    "equipment": "Cable",
+    "pattern": "rear delt",
+    "cue": "Pull smoothly without shrugging."
+  },
+  {
+    "id": "ascend-ex-e0d897e509b81952",
+    "name": "Reverse cable fly",
+    "group": "Shoulders",
+    "equipment": "Cable",
+    "pattern": "rear delt",
+    "cue": "Pull smoothly without shrugging."
+  },
+  {
+    "id": "ascend-ex-6b9e9bf63d2bb68f",
+    "name": "Reverse pec deck",
+    "group": "Shoulders",
+    "equipment": "Machine",
+    "pattern": "rear delt",
+    "cue": "Adjust handles and keep torso supported."
+  },
+  {
+    "id": "ascend-ex-c48f3bf1c862335b",
+    "name": "Cable curl",
+    "group": "Arms",
+    "equipment": "Cable",
+    "pattern": "curl",
+    "cue": "Keep elbows steady and lower slowly."
+  },
+  {
+    "id": "ascend-ex-b89563d97f5ccada",
+    "name": "Single-arm cable curl",
+    "group": "Arms",
+    "equipment": "Cable",
+    "pattern": "curl",
+    "cue": "Keep elbows steady and lower slowly."
+  },
+  {
+    "id": "ascend-ex-d2d480f823f193e0",
+    "name": "Overhand cable curl",
+    "group": "Arms",
+    "equipment": "Cable",
+    "pattern": "curl",
+    "cue": "Keep elbows steady and lower slowly."
+  },
+  {
+    "id": "ascend-ex-f30d7a239a327747",
+    "name": "Bayesian cable curl",
+    "group": "Arms",
+    "equipment": "Cable",
+    "pattern": "curl",
+    "cue": "Keep elbows steady and lower slowly."
+  },
+  {
+    "id": "ascend-ex-eedfad00abfeb9e8",
+    "name": "Cable hammer curl",
+    "group": "Arms",
+    "equipment": "Cable",
+    "pattern": "curl",
+    "cue": "Keep elbows steady and lower slowly."
+  },
+  {
+    "id": "ascend-ex-ebbafddbaef6d911",
+    "name": "Dumbbell curl",
+    "group": "Arms",
+    "equipment": "Dumbbell",
+    "pattern": "curl",
+    "cue": "Avoid swinging and control lowering."
+  },
+  {
+    "id": "ascend-ex-dd86b42e482be6c6",
+    "name": "Hammer curl",
+    "group": "Arms",
+    "equipment": "Dumbbell",
+    "pattern": "curl",
+    "cue": "Avoid swinging and control lowering."
+  },
+  {
+    "id": "ascend-ex-4c839f0502b6a50b",
+    "name": "Incline dumbbell curl",
+    "group": "Arms",
+    "equipment": "Dumbbell",
+    "pattern": "curl",
+    "cue": "Avoid swinging and control lowering."
+  },
+  {
+    "id": "ascend-ex-901d5029bd7b18cc",
+    "name": "Concentration curl",
+    "group": "Arms",
+    "equipment": "Dumbbell",
+    "pattern": "curl",
+    "cue": "Avoid swinging and control lowering."
+  },
+  {
+    "id": "ascend-ex-d9eeb2f8c4d0e25f",
+    "name": "Cross-body hammer curl",
+    "group": "Arms",
+    "equipment": "Dumbbell",
+    "pattern": "curl",
+    "cue": "Avoid swinging and control lowering."
+  },
+  {
+    "id": "ascend-ex-71be2fb11bf60846",
+    "name": "Zottman curl",
+    "group": "Arms",
+    "equipment": "Dumbbell",
+    "pattern": "curl",
+    "cue": "Avoid swinging and control lowering."
+  },
+  {
+    "id": "ascend-ex-078fa03e0e947655",
+    "name": "Barbell curl",
+    "group": "Arms",
+    "equipment": "Barbell",
+    "pattern": "curl",
+    "cue": "Keep torso still and wrists comfortable."
+  },
+  {
+    "id": "ascend-ex-ae55e43761e2dd90",
+    "name": "EZ-bar curl",
+    "group": "Arms",
+    "equipment": "Barbell",
+    "pattern": "curl",
+    "cue": "Keep torso still and wrists comfortable."
+  },
+  {
+    "id": "ascend-ex-792934a7be651fa1",
+    "name": "Reverse curl",
+    "group": "Arms",
+    "equipment": "Barbell",
+    "pattern": "curl",
+    "cue": "Keep torso still and wrists comfortable."
+  },
+  {
+    "id": "ascend-ex-45279a668ae732a1",
+    "name": "Preacher curl machine",
+    "group": "Arms",
+    "equipment": "Machine",
+    "pattern": "curl",
+    "cue": "Align elbows with support and move smoothly."
+  },
+  {
+    "id": "ascend-ex-569c08691265d57e",
+    "name": "Biceps curl machine",
+    "group": "Arms",
+    "equipment": "Machine",
+    "pattern": "curl",
+    "cue": "Align elbows with support and move smoothly."
+  },
+  {
+    "id": "ascend-ex-8f4f42cf84135831",
+    "name": "Tricep pushdown",
+    "group": "Arms",
+    "equipment": "Cable",
+    "pattern": "triceps",
+    "cue": "Keep upper arms steady and extend elbows."
+  },
+  {
+    "id": "ascend-ex-d6abf43237a0ba00",
+    "name": "Rope pushdown",
+    "group": "Arms",
+    "equipment": "Cable",
+    "pattern": "triceps",
+    "cue": "Keep upper arms steady and extend elbows."
+  },
+  {
+    "id": "ascend-ex-9d63d316bafb50b2",
+    "name": "Single-arm pushdown",
+    "group": "Arms",
+    "equipment": "Cable",
+    "pattern": "triceps",
+    "cue": "Keep upper arms steady and extend elbows."
+  },
+  {
+    "id": "ascend-ex-ec191ef10ad37b5b",
+    "name": "Overhead cable extension",
+    "group": "Arms",
+    "equipment": "Cable",
+    "pattern": "triceps",
+    "cue": "Keep upper arms steady and extend elbows."
+  },
+  {
+    "id": "ascend-ex-701267d360479c14",
+    "name": "Reverse-grip pushdown",
+    "group": "Arms",
+    "equipment": "Cable",
+    "pattern": "triceps",
+    "cue": "Keep upper arms steady and extend elbows."
+  },
+  {
+    "id": "ascend-ex-1eb6b5f8b143a736",
+    "name": "Overhead dumbbell extension",
+    "group": "Arms",
+    "equipment": "Dumbbell",
+    "pattern": "triceps",
+    "cue": "Keep upper arms steady and use comfortable range."
+  },
+  {
+    "id": "ascend-ex-2bf08d39a37eb9d0",
+    "name": "Dumbbell kickback",
+    "group": "Arms",
+    "equipment": "Dumbbell",
+    "pattern": "triceps",
+    "cue": "Keep upper arms steady and use comfortable range."
+  },
+  {
+    "id": "ascend-ex-926b8d4be784b4d4",
+    "name": "Lying dumbbell extension",
+    "group": "Arms",
+    "equipment": "Dumbbell",
+    "pattern": "triceps",
+    "cue": "Keep upper arms steady and use comfortable range."
+  },
+  {
+    "id": "ascend-ex-fc1a9b95a25dadb6",
+    "name": "Seated tricep machine",
+    "group": "Arms",
+    "equipment": "Machine",
+    "pattern": "triceps",
+    "cue": "Adjust seat and extend smoothly."
+  },
+  {
+    "id": "ascend-ex-4864057c142399e8",
+    "name": "Standing tricep machine",
+    "group": "Arms",
+    "equipment": "Machine",
+    "pattern": "triceps",
+    "cue": "Adjust seat and extend smoothly."
+  },
+  {
+    "id": "ascend-ex-20f04ae5f8a26666",
+    "name": "Dumbbell shrug",
+    "group": "Traps",
+    "equipment": "Dumbbell",
+    "pattern": "shrug",
+    "cue": "Raise shoulders vertically without rolling."
+  },
+  {
+    "id": "ascend-ex-72d864760fd210e8",
+    "name": "Seated dumbbell shrug",
+    "group": "Traps",
+    "equipment": "Dumbbell",
+    "pattern": "shrug",
+    "cue": "Raise shoulders vertically without rolling."
+  },
+  {
+    "id": "ascend-ex-8f91482486f2ac20",
+    "name": "Barbell shrug",
+    "group": "Traps",
+    "equipment": "Barbell",
+    "pattern": "shrug",
+    "cue": "Keep arms long and raise shoulders vertically."
+  },
+  {
+    "id": "ascend-ex-b2713ff2e5dbaa11",
+    "name": "Behind-back barbell shrug",
+    "group": "Traps",
+    "equipment": "Barbell",
+    "pattern": "shrug",
+    "cue": "Keep arms long and raise shoulders vertically."
+  },
+  {
+    "id": "ascend-ex-39dca638fa241060",
+    "name": "Smith shrug",
+    "group": "Traps",
+    "equipment": "Machine",
+    "pattern": "shrug",
+    "cue": "Raise shoulders without rolling."
+  },
+  {
+    "id": "ascend-ex-74c0ca2fe102c254",
+    "name": "Plank",
+    "group": "Core",
+    "equipment": "Bodyweight",
+    "pattern": "stability",
+    "cue": "Brace gently and breathe normally."
+  },
+  {
+    "id": "ascend-ex-07eb2c0555be1c15",
+    "name": "Side plank",
+    "group": "Core",
+    "equipment": "Bodyweight",
+    "pattern": "stability",
+    "cue": "Brace gently and breathe normally."
+  },
+  {
+    "id": "ascend-ex-9dbe177588c09b2e",
+    "name": "Dead bug",
+    "group": "Core",
+    "equipment": "Bodyweight",
+    "pattern": "stability",
+    "cue": "Brace gently and breathe normally."
+  },
+  {
+    "id": "ascend-ex-f6c91bdfda75728a",
+    "name": "Bird dog",
+    "group": "Core",
+    "equipment": "Bodyweight",
+    "pattern": "stability",
+    "cue": "Brace gently and breathe normally."
+  },
+  {
+    "id": "ascend-ex-7ec5eb8300a091b9",
+    "name": "Hollow hold",
+    "group": "Core",
+    "equipment": "Bodyweight",
+    "pattern": "stability",
+    "cue": "Brace gently and breathe normally."
+  },
+  {
+    "id": "ascend-ex-7d7019a245e17755",
+    "name": "Crunch",
+    "group": "Core",
+    "equipment": "Bodyweight",
+    "pattern": "flexion",
+    "cue": "Move slowly and avoid pulling on neck."
+  },
+  {
+    "id": "ascend-ex-64f620a5d83115df",
+    "name": "Reverse crunch",
+    "group": "Core",
+    "equipment": "Bodyweight",
+    "pattern": "flexion",
+    "cue": "Move slowly and avoid pulling on neck."
+  },
+  {
+    "id": "ascend-ex-a47893188bb18c1a",
+    "name": "Incline sit-up",
+    "group": "Core",
+    "equipment": "Bodyweight",
+    "pattern": "flexion",
+    "cue": "Move slowly and avoid pulling on neck."
+  },
+  {
+    "id": "ascend-ex-13bcf44a6a3ef257",
+    "name": "Bent-knee leg raise",
+    "group": "Core",
+    "equipment": "Bodyweight",
+    "pattern": "flexion",
+    "cue": "Move slowly and avoid pulling on neck."
+  },
+  {
+    "id": "ascend-ex-764814802bd3a79f",
+    "name": "Pallof press",
+    "group": "Core",
+    "equipment": "Cable",
+    "pattern": "stability",
+    "cue": "Resist rotation and maintain posture."
+  },
+  {
+    "id": "ascend-ex-92ada04571562ce8",
+    "name": "Cable anti-rotation hold",
+    "group": "Core",
+    "equipment": "Cable",
+    "pattern": "stability",
+    "cue": "Resist rotation and maintain posture."
+  },
+  {
+    "id": "ascend-ex-0e81a0808d262f69",
+    "name": "Cable crunch",
+    "group": "Core",
+    "equipment": "Cable",
+    "pattern": "flexion",
+    "cue": "Curl torso with control rather than pulling with arms."
+  },
+  {
+    "id": "ascend-ex-06325cfd1a19631c",
+    "name": "Farmer carry",
+    "group": "Core",
+    "equipment": "Dumbbell",
+    "pattern": "carry",
+    "cue": "Stand tall and walk with controlled steps."
+  },
+  {
+    "id": "ascend-ex-c424090053eef8fb",
+    "name": "Suitcase carry",
+    "group": "Core",
+    "equipment": "Dumbbell",
+    "pattern": "carry",
+    "cue": "Stand tall and walk with controlled steps."
+  },
+  {
+    "id": "ascend-ex-47fa31dfacad6b21",
+    "name": "Treadmill walk",
+    "group": "Conditioning",
+    "equipment": "Machine",
+    "pattern": "cardio",
+    "cue": "Start easy and adjust effort to comfort."
+  },
+  {
+    "id": "ascend-ex-1bd78921acfcf423",
+    "name": "Treadmill run",
+    "group": "Conditioning",
+    "equipment": "Machine",
+    "pattern": "cardio",
+    "cue": "Start easy and adjust effort to comfort."
+  },
+  {
+    "id": "ascend-ex-f540f8186632dd0b",
+    "name": "Stationary bike",
+    "group": "Conditioning",
+    "equipment": "Machine",
+    "pattern": "cardio",
+    "cue": "Start easy and adjust effort to comfort."
+  },
+  {
+    "id": "ascend-ex-8a97e84889f234d8",
+    "name": "Elliptical",
+    "group": "Conditioning",
+    "equipment": "Machine",
+    "pattern": "cardio",
+    "cue": "Start easy and adjust effort to comfort."
+  },
+  {
+    "id": "ascend-ex-7ee087a8117597a1",
+    "name": "Rowing machine",
+    "group": "Conditioning",
+    "equipment": "Machine",
+    "pattern": "cardio",
+    "cue": "Start easy and adjust effort to comfort."
+  },
+  {
+    "id": "ascend-ex-3b951a83f1793c29",
+    "name": "Stair climber",
+    "group": "Conditioning",
+    "equipment": "Machine",
+    "pattern": "cardio",
+    "cue": "Start easy and adjust effort to comfort."
+  },
+  {
+    "id": "ascend-ex-f1e4f12d706e1c4c",
+    "name": "Outdoor walk",
+    "group": "Conditioning",
+    "equipment": "Bodyweight",
+    "pattern": "cardio",
+    "cue": "Build duration gradually and maintain comfortable effort."
+  },
+  {
+    "id": "ascend-ex-115ebed684bf294d",
+    "name": "Outdoor run",
+    "group": "Conditioning",
+    "equipment": "Bodyweight",
+    "pattern": "cardio",
+    "cue": "Build duration gradually and maintain comfortable effort."
+  },
+  {
+    "id": "ascend-ex-9bb31277fce8724c",
+    "name": "March in place",
+    "group": "Conditioning",
+    "equipment": "Bodyweight",
+    "pattern": "cardio",
+    "cue": "Build duration gradually and maintain comfortable effort."
+  },
+  {
+    "id": "ascend-ex-6a47ae638b04ef6c",
+    "name": "Low-impact jumping jack",
+    "group": "Conditioning",
+    "equipment": "Bodyweight",
+    "pattern": "cardio",
+    "cue": "Build duration gradually and maintain comfortable effort."
+  },
+  {
+    "id": "ascend-ex-df0df4c56e7f4ca6",
+    "name": "Sled push",
+    "group": "Conditioning",
+    "equipment": "Machine",
+    "pattern": "sled",
+    "cue": "Brace torso and use controlled steps."
+  },
+  {
+    "id": "ascend-ex-af8466d17d3d0e56",
+    "name": "Sled drag",
+    "group": "Conditioning",
+    "equipment": "Machine",
+    "pattern": "sled",
+    "cue": "Brace torso and use controlled steps."
+  },
+  {
+    "id": "ascend-ex-cedeeb9a7b7e3588",
+    "name": "Cat-cow",
+    "group": "Mobility",
+    "equipment": "Bodyweight",
+    "pattern": "mobility",
+    "cue": "Move gently within a comfortable range; do not force."
+  },
+  {
+    "id": "ascend-ex-e63d25c43c627bfa",
+    "name": "Thoracic rotation",
+    "group": "Mobility",
+    "equipment": "Bodyweight",
+    "pattern": "mobility",
+    "cue": "Move gently within a comfortable range; do not force."
+  },
+  {
+    "id": "ascend-ex-a2836d95f72a3bcc",
+    "name": "Hip flexor stretch",
+    "group": "Mobility",
+    "equipment": "Bodyweight",
+    "pattern": "mobility",
+    "cue": "Move gently within a comfortable range; do not force."
+  },
+  {
+    "id": "ascend-ex-b0cb482ae4e8bf9c",
+    "name": "Calf stretch",
+    "group": "Mobility",
+    "equipment": "Bodyweight",
+    "pattern": "mobility",
+    "cue": "Move gently within a comfortable range; do not force."
+  },
+  {
+    "id": "ascend-ex-96d01d874bbacf8c",
+    "name": "Ankle rocks",
+    "group": "Mobility",
+    "equipment": "Bodyweight",
+    "pattern": "mobility",
+    "cue": "Move gently within a comfortable range; do not force."
+  },
+  {
+    "id": "ascend-ex-b5839fa39cfc5349",
+    "name": "Shoulder circles",
+    "group": "Mobility",
+    "equipment": "Bodyweight",
+    "pattern": "mobility",
+    "cue": "Move gently within a comfortable range; do not force."
+  },
+  {
+    "id": "ascend-ex-038b27dddfe31960",
+    "name": "Hamstring stretch",
+    "group": "Mobility",
+    "equipment": "Bodyweight",
+    "pattern": "mobility",
+    "cue": "Move gently within a comfortable range; do not force."
+  },
+  {
+    "id": "ascend-ex-3d6271304135d7f2",
+    "name": "Child pose",
+    "group": "Mobility",
+    "equipment": "Bodyweight",
+    "pattern": "mobility",
+    "cue": "Move gently within a comfortable range; do not force."
+  },
+  {
+    "id": "ascend-ex-3fd94bc5261421eb",
+    "name": "90-90 hip rotation",
+    "group": "Mobility",
+    "equipment": "Bodyweight",
+    "pattern": "mobility",
+    "cue": "Move gently within a comfortable range; do not force."
+  },
+  {
+    "id": "ascend-ex-0221536a88cf5868",
+    "name": "Wall slide",
+    "group": "Mobility",
+    "equipment": "Bodyweight",
+    "pattern": "mobility",
+    "cue": "Move gently within a comfortable range; do not force."
+  }
+]
