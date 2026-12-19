@@ -1,2 +1,2 @@
-# ASCEND v0.2.1
-Export a JSON backup before updating. Upload all root files to the existing ASCEND repository, preserving existing art and art-original folders. No artwork changes in this release. Wait for GitHub Pages deployment. Close all ASCEND tabs and reopen if the old service worker still controls the app. Future updates can use the Update available button. Do not clear site data. Fresh installs need all folders. No REBUILT changes.
+# ASCEND v0.3.0
+Back up existing data. Upload all root files to GitHub Pages, including new nutrition.js. Existing art folders remain unchanged. Nutrition is stored in the existing IndexedDB record. Barcode lookup uses Open Food Facts; camera scanning requires HTTPS and native BarcodeDetector support. Manual barcode and food entry are alternatives. Recipe nutrition is based on final recipe weight. Defaults are editable examples.
