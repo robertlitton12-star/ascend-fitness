@@ -1,7 +1,6 @@
 'use strict';
 const meals=['Breakfast','Lunch','Dinner','Snacks'], nutrients=['calories','protein','carbs','fat'];
 let foodDate=day(), foodDraft=null, cameraStream=null, scanToken=0;
-const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const nutrition=()=>state.nutrition||{entries:[],foods:[]};
 const totals=(date=day())=>nutrition().entries.filter(e=>e.date===date).reduce((a,e)=>(nutrients.forEach(k=>a[k]+=e[k]*e.grams/100),a),{calories:0,protein:0,carbs:0,fat:0});
 const goals=()=>({calories:state.settings.calories,protein:state.settings.protein,carbs:state.settings.carbs??250,fat:state.settings.fat??65});

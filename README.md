@@ -1,2 +1,2 @@
-# ASCEND v0.3.0
+# ASCEND v0.3.1
 Back up existing data. Upload all root files to GitHub Pages, including new nutrition.js. Existing art folders remain unchanged. Nutrition is stored in the existing IndexedDB record. Barcode lookup uses Open Food Facts; camera scanning requires HTTPS and native BarcodeDetector support. Manual barcode and food entry are alternatives. Recipe nutrition is based on final recipe weight. Defaults are editable examples.

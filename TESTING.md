@@ -1,2 +1,1 @@
-# Validation
-JavaScript syntax checked with Node. Archive integrity checked. Live Android, camera permissions, external lookup, offline behavior and migration require device testing. No claim of end-to-end browser testing.
+Node syntax checks and combined classic-script parse check. Live Android, service worker update and data migration not verified.
